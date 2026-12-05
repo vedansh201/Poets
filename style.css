@@ -375,3 +375,12 @@ body:has(.tribute-drawer[open]) { overflow: hidden; }
   color: var(--wine);
   font-size: 1.05rem;
 }
+
+.site-disclaimer {
+  width: min(75rem, calc(100% - 2 * var(--gutter)));
+  margin-inline: auto;
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
