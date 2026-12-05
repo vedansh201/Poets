@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A visual essay on Mr. Keating's lessons in Dead Poets Society.">
+  <meta name="theme-color" content="#eee7d8">
+  <title>Dead Poets Society, A Verse of Your Own</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="entrance.js" defer></script>
+  <script src="tribute.js" defer></script>
+</head>
+<body>
+  <div class="curtain" aria-hidden="true"></div>
+
+  <section id="entrance" class="entrance" aria-labelledby="entrance-title" hidden>
+    <div class="entrance-page">
+      <h1 id="entrance-title">Dead Poets Society</h1>
+      <p id="entrance-question">Which phrase means “seize the day”?</p>
+      <div id="entrance-options" class="entrance-options"
+           role="group" aria-labelledby="entrance-question">
+        <button type="button"
+                data-clue="That's how the students address Keating. Look for the Latin phrase.">
+          O Captain! My Captain!
+        </button>
+        <button type="button" data-enter>Carpe diem</button>
+        <button type="button"
+                data-clue="That's Keating's question about what you'll contribute. Look for the Latin phrase.">
+          What will your verse be?
+        </button>
+      </div>
+      <p id="entrance-hint" class="entrance-hint" role="status"></p>
+    </div>
+  </section>
+
+  <div id="site-content">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="mast" id="top">
+      <a class="wordmark" href="#top">Dead Poets Society</a>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="title" data-tribute-swipe>
+        <figure class="hero-image">
+          <img src="assets/classroom.webp" width="1500" height="1007"
+               alt="Mr. Keating holds an open book as his students gather around him.">
+          <figcaption>
+            <span>Robin Williams as John Keating , 1989</span>
+            <span>The greatest teacher of all time</span>
+          </figcaption>
+        </figure>
+        <div class="hero-copy">
+          <h1 id="title" tabindex="-1">A Verse of<br>Your Own.</h1>
+          <p class="hero-intro">
+            <span>Mr. Keating brought poetry off the page.</span>
+            <span>He taught his students to find their own voices.</span>
+          </p>
+          <button class="tribute-toggle" type="button" aria-label="Open Robin Williams tribute"
+                  aria-haspopup="dialog" aria-controls="tribute" hidden>
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M19 12H5m0 0 6 6m-6-6 6-6"/>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <section id="seize" class="lesson seize" aria-labelledby="seize-title">
+        <div class="quote-panel">
+          <p class="label" id="seize-title">On paying attention</p>
+          <blockquote>“Carpe diem.”</blockquote>
+          <p class="poem">
+            Gather ye rosebuds while ye may,<br>
+            Old Time is still a-flying;<br>
+            And this same flower that smiles today<br>
+            Tomorrow will be dying.
+          </p>
+        </div>
+        <figure>
+          <img loading="lazy" src="assets/carpe-diem.jpg" width="750" height="500"
+               alt="Mr. Keating kneels in front of his students in the classroom.">
+        </figure>
+      </section>
+
+      <section id="perspective" class="lesson perspective" aria-labelledby="perspective-title">
+        <figure>
+          <img loading="lazy" src="assets/perspective.jpg" width="1600" height="900"
+               alt="Mr. Keating reaches out as he speaks in front of the classroom bookshelves.">
+        </figure>
+        <div class="quote-panel">
+          <p class="label" id="perspective-title">On looking again</p>
+          <blockquote>“We must constantly look at things in a different way.”</blockquote>
+        </div>
+      </section>
+
+      <section id="dreams" class="lesson dreams" aria-labelledby="dreams-title">
+        <h2 id="dreams-title">Only in Their Dreams</h2>
+        <figure class="dreams-still">
+          <img loading="lazy" src="assets/keating-doorway.webp" width="1045" height="699"
+               alt="Mr. Keating pauses in a doorway, wearing a tan coat and striped scarf.">
+        </figure>
+        <div class="dreams-exchange">
+          <figure>
+            <blockquote>“Show me a heart unfettered by foolish dreams, and I'll show you a happy man.”</blockquote>
+            <figcaption>Mr. McAllister</figcaption>
+          </figure>
+          <figure>
+            <blockquote>
+              “But only in their dreams can men be truly free.<br>
+              'Twas always thus, and always thus will be.”
+            </blockquote>
+            <figcaption>Mr. Keating</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="verse" class="lesson verse" aria-labelledby="verse-title">
+        <figure>
+          <img loading="lazy" src="assets/autumn.jpg" width="1218" height="762"
+               alt="Students in red sweaters lift a smiling Keating amid golden autumn leaves.">
+        </figure>
+        <div class="quote-panel">
+          <p class="label" id="verse-title">On finding your voice</p>
+          <blockquote>“What will your verse be?”</blockquote>
+          <p class="poem">The question, O me! so sad, recurring—What good amid these, O me, O life?</p>
+          <p class="poem">
+            <em>Answer.</em><br>
+            That you are here—that life exists and identity,<br>
+            That the powerful play goes on, and you may contribute a verse.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="tribute-drawer" id="tribute" aria-labelledby="tribute-title">
+      <form method="dialog">
+        <button class="tribute-close" aria-label="Close tribute" autofocus>*</button>
+      </form>
+      <article class="tribute">
+        <figure class="tribute-photo">
+          <img src="assets/keating-doorway.webp" width="1045" height="699"
+               alt="Robin Williams as John Keating, looking back from the classroom doorway.">
+          <figcaption>Robin Williams as John Keating in <cite>Dead Poets Society</cite></figcaption>
+        </figure>
+        <div class="tribute-copy">
+          <p class="label">In memory of</p>
+          <h2 id="tribute-title">Robin Williams</h2>
+          <p class="tribute-dates">
+            <time datetime="1951-07-21">1951</time>-<time datetime="2014-08-11">2014</time>
+          </p>
+          <p>Robin Williams could make a room laugh, then hold it in silence. As Mr. Keating, he made poetry feel like something worth carrying out of the classroom.</p>
+          <p class="tribute-farewell">Rest in peace, Robin.</p>
+        </div>
+      </article>
+    </dialog>
+  </div>
+</body>
+</html>
